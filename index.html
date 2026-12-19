@@ -5,37 +5,67 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <style>
-        th,td{
-          border: 1px solid black;
-          color:white
+        body{
+            margin:auto;
+             text-align: center;
         }
-        table{
-            background-color: blue;
+        .container{
+            text-align: center;
+            border: 1px solid black;
+            width: 50%;
+            margin: auto;
+            height: 200px;
+            border-radius: 15px;
+
+
+        }.email{
+            width: 50%;
+            display: inline;
+            font-size: 25px;
+
+        }
+        .password{
+            width: 50%;
+            display: inline;
+            font-size: 25px;
+
+        }
+        .button a{
+            width: 70%;
+            font-size: 25px;
+            background-color: blueviolet;
+            color:white;
+            text-decoration: none;
+            padding: 5px;
+          
+        }
+        .pass{
+            
+            text-align: center;
+        }
+        .button{
+            margin-top: 10px;
         }
     </style>
 </head>
 <body>
-    <table style="width:100%;">
-        <tr>
-            <th>id</th>
-            <th>Ad</th>
-            <th>Soyad</th>
-            <th>Notu</th>
-        </tr>
-        <tr>
-            <td>1</td>
-            <td>Deniz</td>
-            <td>Doğruel</td>
-            <td>55</td>
+    <div class="container">
+        <h2>Giriş yap</h2>
+    <form action="" method="post">
+        <div class="email">
+            <label for="email" class="email">Email Giriniz:</label>
+            <input type="email" id="email" class="email" placeholder="email giriniz...">
 
-        </tr>
-        <tr>
-            <td>2</td>
-            <td>Ahmet</td>
-            <td>Kaya</td>
-            <td>75</td>
+        </div>
+          <div class="pass">
+            <label for="password" class="password">Sifre Giriniz:</label>
+            <input type="password" id="password" class="password" placeholder="sifre giriniz...">
 
-        </tr>
-    </table>
+        </div>
+        <div class="button">
+            <a href="anasayfa.html">Giriş yap</a>
+        </div>
+    </form>
+    </div>
 </body>
 </html>
